@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none" stroke="#1e3a2f" stroke-opacity=".10" stroke-width="1.2" preserveAspectRatio="xMidYMid slice">
+  <g id="c"><path d="M120 330C90 200 240 90 400 140S640 260 560 390 290 520 170 450 130 370 120 330Z"/></g>
+  <g transform="translate(400 300) scale(.82) translate(-400 -300)"><use href="#c"/></g>
+  <g transform="translate(400 300) scale(.64) translate(-400 -300)"><use href="#c"/></g>
+  <g transform="translate(400 300) scale(.46) translate(-400 -300)"><use href="#c"/></g>
+  <g transform="translate(400 300) scale(.28) translate(-400 -300)"><use href="#c"/></g>
+  <g transform="translate(400 300) scale(1.18) translate(-400 -300)"><use href="#c"/></g>
+  <g transform="translate(400 300) scale(1.4) translate(-400 -300)"><use href="#c"/></g>
+</svg>
