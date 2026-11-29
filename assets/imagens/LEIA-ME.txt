@@ -1,0 +1,2 @@
+Coloque aqui as imagens de capa dos artigos (JPG, PNG ou WebP).
+Dica: use imagens de 1600 x 900 px (proporção 16:9) e nomes sem espaços, ex.: camadas-da-terra.jpg
