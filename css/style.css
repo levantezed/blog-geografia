@@ -1,0 +1,123 @@
+/* ==========================================================
+   Rosa-dos-Ventos — folha de estilos única do site
+   Para mudar as cores do site inteiro, edite as variáveis abaixo.
+   ========================================================== */
+:root{
+  --verde:#1e3a2f; --verde-2:#2d5543; --bege:#f3eee3; --bege-2:#e8e0cf; --areia:#c9bfa5;
+  --branco:#fffdf8; --cinza:#6b7068; --cinza-claro:#d9d6cc; --tinta:#1f2621;
+  --serif:Georgia,"Iowan Old Style","Palatino Linotype",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --largura:1080px; --leitura:700px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bege);color:var(--tinta);font:17px/1.7 var(--serif)}
+img{max-width:100%;display:block}
+a{color:var(--verde-2)}
+h1,h2,h3{font-weight:700;line-height:1.2;color:var(--verde)}
+:focus-visible{outline:3px solid var(--verde-2);outline-offset:3px}
+.container{max-width:var(--largura);margin:0 auto;padding:0 22px}
+
+/* ---------- Cabeçalho ---------- */
+.topo{position:sticky;top:0;z-index:20;background:rgba(243,238,227,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--cinza-claro)}
+.topo-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--verde);font:700 1.2rem var(--serif)}
+.logo img{width:30px;height:30px}
+.menu{display:flex;gap:26px}
+.menu a{font:500 .95rem var(--sans);text-decoration:none;color:var(--tinta);padding:6px 0;border-bottom:2px solid transparent;transition:border-color .25s,color .25s}
+.menu a:hover{color:var(--verde-2);border-color:var(--areia)}
+.menu-btn{display:none;background:none;border:1px solid var(--verde);color:var(--verde);border-radius:6px;padding:6px 12px;font:600 .9rem var(--sans);cursor:pointer}
+.progresso{position:fixed;top:0;left:0;height:3px;width:0;background:var(--verde-2);z-index:30}
+
+/* ---------- Página inicial ---------- */
+.hero{position:relative;background:var(--bege) url("../assets/topografia.svg") center/cover no-repeat;border-bottom:1px solid var(--cinza-claro)}
+.hero-in{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center;padding:72px 22px}
+.coords{font:500 .78rem var(--sans);letter-spacing:.14em;color:var(--cinza);text-transform:uppercase;margin:0 0 14px}
+.hero h1{font-size:clamp(2.4rem,6vw,3.8rem);margin:0 0 12px}
+.hero .lema{font-size:1.3rem;color:var(--verde-2);margin:0 0 18px;font-style:italic}
+.hero p{max-width:52ch;margin:0}
+.hero-rosa{justify-self:center;width:min(260px,60vw);opacity:.95}
+
+.secao{padding:64px 0}
+.secao-titulo{display:flex;align-items:baseline;gap:14px;margin:0 0 32px}
+.secao-titulo h2{margin:0;font-size:1.9rem}
+.secao-titulo::after{content:"";flex:1;height:1px;background:var(--areia)}
+
+/* ---------- Cartões ---------- */
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:26px}
+.cartao{position:relative;display:flex;flex-direction:column;background:var(--branco);border:1px solid var(--cinza-claro);border-radius:10px;overflow:hidden;transition:transform .3s ease,box-shadow .3s ease,border-color .3s}
+.cartao:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(30,58,47,.12);border-color:var(--areia)}
+.cartao-corpo{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cartao h3{margin:0;font-size:1.3rem}
+.cartao p{margin:0;color:#3d463f;font-size:.98rem;line-height:1.55}
+.cartao time,.meta{font:500 .82rem var(--sans);color:var(--cinza);letter-spacing:.02em}
+.cartao .ler{margin-top:auto;padding-top:8px;font:600 .92rem var(--sans);color:var(--verde-2);text-decoration:none}
+.cartao .ler::after{content:"";position:absolute;inset:0}   /* torna o cartão inteiro clicável */
+.cartao .ler span{display:inline-block;transition:transform .25s}
+.cartao:hover .ler span{transform:translateX(4px)}
+
+/* ---------- Espaço de imagem (vazio até você inserir <img>) ---------- */
+.capa{margin:0;aspect-ratio:16/9;background:var(--bege-2);overflow:hidden}
+.capa img{width:100%;height:100%;object-fit:cover}
+.capa:not(:has(img)){background:var(--bege-2) url("../assets/topografia.svg") center/cover;display:grid;place-items:center}
+.capa:not(:has(img))::before{content:"Espaço para imagem de capa";font:500 .8rem var(--sans);color:var(--cinza);letter-spacing:.08em;text-transform:uppercase}
+
+/* ---------- Sobre ---------- */
+.sobre{background:var(--branco);border-top:1px solid var(--cinza-claro);border-bottom:1px solid var(--cinza-claro)}
+.sobre-in{max-width:var(--leitura)}
+.sobre p{margin:0 0 1em}
+
+/* ---------- Artigo ---------- */
+.artigo{max-width:var(--leitura);margin:0 auto;padding:36px 22px 72px;animation:entrar .5s ease both}
+@keyframes entrar{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.voltar{display:inline-block;font:500 .92rem var(--sans);text-decoration:none;color:var(--verde-2);margin-bottom:28px}
+.voltar:hover{text-decoration:underline}
+.artigo .meta{margin:0 0 10px;text-transform:uppercase;letter-spacing:.1em}
+.artigo h1{font-size:clamp(2rem,5vw,2.9rem);margin:0 0 14px}
+.subtitulo{font-size:1.25rem;color:var(--verde-2);font-style:italic;margin:0 0 28px;line-height:1.5}
+.artigo .capa{border-radius:10px;margin:0 -0px 36px;border:1px solid var(--cinza-claro)}
+.conteudo h2{font-size:1.55rem;margin:2.2em 0 .6em;padding-top:.3em;border-top:1px solid var(--areia)}
+.conteudo h3{font-size:1.15rem;margin:1.6em 0 .4em}
+.conteudo p{margin:0 0 1.15em}
+.conteudo ul,.conteudo ol{padding-left:1.3em;margin:0 0 1.3em}
+.conteudo li{margin-bottom:.5em}
+.conteudo blockquote{margin:1.6em 0;padding:.4em 0 .4em 1.2em;border-left:3px solid var(--verde-2);color:var(--verde);font-style:italic}
+.conteudo figure{margin:1.8em 0}
+.conteudo figure img{border-radius:8px}
+.conteudo figcaption{font:.85rem var(--sans);color:var(--cinza);margin-top:8px}
+.conteudo strong{color:var(--verde)}
+
+/* ---------- Questões ---------- */
+.questoes{margin-top:64px;padding:32px 28px;background:var(--branco);border:1px solid var(--areia);border-radius:12px}
+.questoes>h2{margin:0 0 4px;font-size:1.6rem}
+.questoes>.aviso{font:.9rem var(--sans);color:var(--cinza);margin:0 0 26px}
+.questao{padding:22px 0;border-top:1px dashed var(--areia)}
+.questao h3{font:700 .85rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--verde-2);margin:0 0 10px}
+.enunciado{margin:0 0 14px}
+.alternativas{list-style:upper-alpha;padding-left:1.6em;margin:0 0 14px}
+.alternativas li{margin-bottom:.45em;padding-left:.3em}
+.resposta{font-family:var(--sans);font-size:.95rem}
+.resposta summary{cursor:pointer;font-weight:600;color:var(--verde-2);padding:4px 0}
+.resposta-corpo{margin-top:8px;padding:12px 16px;background:var(--bege);border-left:3px solid var(--verde-2);border-radius:0 6px 6px 0;min-height:1.6em}
+[data-vazio]:empty::before{content:attr(data-vazio);color:var(--cinza);font-style:italic;opacity:.65}
+
+/* ---------- Rodapé ---------- */
+.rodape{background:var(--verde);color:#d9e2dc;padding:34px 0;font:.9rem var(--sans)}
+.rodape-in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.rodape a{color:#fff}
+.rodape p{margin:0}
+
+/* ---------- Responsivo ---------- */
+@media (max-width:760px){
+  body{font-size:16.5px}
+  .menu-btn{display:block}
+  .menu{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--bege);border-bottom:1px solid var(--cinza-claro);padding:8px 22px 14px}
+  .menu.aberto{display:flex}
+  .menu a{padding:12px 0;border-bottom:1px solid var(--cinza-claro)}
+  .hero-in{grid-template-columns:1fr;padding:44px 22px}
+  .hero-rosa{order:-1;width:130px;justify-self:start}
+  .secao{padding:44px 0}
+  .questoes{padding:24px 18px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media print{.topo,.progresso,.rodape,.voltar{display:none}body{background:#fff}}
