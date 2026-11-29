@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Título do artigo — Rosa-dos-Ventos</title>
+  <meta name="description" content="Descrição curta do artigo.">
+  <link rel="icon" href="../assets/rosa.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="topo">
+  <div class="progresso" aria-hidden="true"></div>
+  <header class="topo">
+    <div class="container topo-in">
+      <a class="logo" href="../index.html"><img src="../assets/rosa.svg" alt="">Rosa-dos-Ventos</a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav class="menu" id="menu" aria-label="Navegação principal">
+        <a href="../index.html">Início</a>
+        <a href="../index.html#artigos">Artigos</a>
+        <a href="../index.html#sobre">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="artigo">
+    <a class="voltar" href="../index.html#artigos">← Voltar para o início</a>
+
+    <!-- 1) DATA: altere o texto e o atributo datetime (AAAA-MM-DD) -->
+    <p class="meta">Publicado em <time datetime="AAAA-MM-DD">DD/MM/AAAA</time> · por Davi Levanteze e Gustavo Camargo</p>
+
+    <!-- 2) TÍTULO -->
+    <h1>Título do artigo</h1>
+
+    <!-- 3) SUBTÍTULO (pequena introdução do tema) -->
+    <p class="subtitulo">Subtítulo: uma breve introdução ao tema.</p>
+
+    <!-- 4) IMAGEM DE CAPA: salve a imagem em assets/imagens/ e troque o comentário abaixo pela tag <img>.
+         A mesma imagem deve ser usada no cartão do index.html. Enquanto estiver vazio, aparece um espaço reservado. -->
+    <figure class="capa"><!-- <img src="../assets/imagens/nome-da-imagem.jpg" alt="Descreva a imagem aqui"> --></figure>
+
+    <!-- 5) CONTEÚDO: use <h2> para seções, <h3> para subseções, <p>, <ul>/<ol>, <blockquote> e <strong>.
+         Imagem adicional: <figure><img src="../assets/imagens/arquivo.jpg" alt="..."><figcaption>Legenda</figcaption></figure> -->
+    <div class="conteudo">
+      <h2>Primeira seção</h2>
+      <p>Escreva aqui o texto da pesquisa. Use um <code>&lt;p&gt;</code> para cada parágrafo e <strong>negrito</strong> para termos importantes.</p>
+      <ul>
+        <li>Item de lista</li>
+        <li>Outro item</li>
+      </ul>
+      <blockquote>Citação ou destaque importante.</blockquote>
+      <h2>Segunda seção</h2>
+      <p>Continue o texto aqui.</p>
+    </div>
+
+    <!-- 6) QUESTÕES DE VESTIBULAR: sempre exatamente 3 -->
+    <section class="questoes" aria-labelledby="titulo-questoes">
+      <h2 id="titulo-questoes">Teste seus conhecimentos</h2>
+      <p class="aviso">Três questões de vestibular sobre o tema. Clique em “Ver resposta” para conferir.</p>
+      <!-- ===== QUESTÃO 1 =====
+           Escreva o enunciado dentro de <p class="enunciado">, uma alternativa dentro de cada <li>
+           e a resposta/resolução dentro de <div class="resposta-corpo">.
+           Se a questão não tiver alternativas, apague a lista <ol class="alternativas">. -->
+      <article class="questao">
+        <h3>Questão 1</h3>
+        <p class="enunciado" data-vazio="Enunciado da questão 1"></p>
+        <ol class="alternativas">
+          <li data-vazio="Alternativa A"></li>
+          <li data-vazio="Alternativa B"></li>
+          <li data-vazio="Alternativa C"></li>
+          <li data-vazio="Alternativa D"></li>
+          <li data-vazio="Alternativa E"></li>
+        </ol>
+        <details class="resposta">
+          <summary>Ver resposta</summary>
+          <div class="resposta-corpo" data-vazio="Resposta correta e resolução"></div>
+        </details>
+      </article>
+      <!-- ===== QUESTÃO 2 =====
+           Escreva o enunciado dentro de <p class="enunciado">, uma alternativa dentro de cada <li>
+           e a resposta/resolução dentro de <div class="resposta-corpo">.
+           Se a questão não tiver alternativas, apague a lista <ol class="alternativas">. -->
+      <article class="questao">
+        <h3>Questão 2</h3>
+        <p class="enunciado" data-vazio="Enunciado da questão 2"></p>
+        <ol class="alternativas">
+          <li data-vazio="Alternativa A"></li>
+          <li data-vazio="Alternativa B"></li>
+          <li data-vazio="Alternativa C"></li>
+          <li data-vazio="Alternativa D"></li>
+          <li data-vazio="Alternativa E"></li>
+        </ol>
+        <details class="resposta">
+          <summary>Ver resposta</summary>
+          <div class="resposta-corpo" data-vazio="Resposta correta e resolução"></div>
+        </details>
+      </article>
+      <!-- ===== QUESTÃO 3 =====
+           Escreva o enunciado dentro de <p class="enunciado">, uma alternativa dentro de cada <li>
+           e a resposta/resolução dentro de <div class="resposta-corpo">.
+           Se a questão não tiver alternativas, apague a lista <ol class="alternativas">. -->
+      <article class="questao">
+        <h3>Questão 3</h3>
+        <p class="enunciado" data-vazio="Enunciado da questão 3"></p>
+        <ol class="alternativas">
+          <li data-vazio="Alternativa A"></li>
+          <li data-vazio="Alternativa B"></li>
+          <li data-vazio="Alternativa C"></li>
+          <li data-vazio="Alternativa D"></li>
+          <li data-vazio="Alternativa E"></li>
+        </ol>
+        <details class="resposta">
+          <summary>Ver resposta</summary>
+          <div class="resposta-corpo" data-vazio="Resposta correta e resolução"></div>
+        </details>
+      </article>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-in">
+      <p>© <span id="ano">2026</span> Rosa-dos-Ventos · Davi Levanteze e Gustavo Camargo</p>
+      <p><a href="../index.html#topo">Voltar ao topo ↑</a></p>
+    </div>
+  </footer>
+  <script src="../js/script.js"></script>
+</body>
+</html>
